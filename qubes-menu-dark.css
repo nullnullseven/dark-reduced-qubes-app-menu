@@ -1,0 +1,12 @@
+@define-color highlight-blue-1 #4488df;
+@define-color highlight-blue-2 #326fbe;
+@define-color left-background #05060A;
+@define-color right-background #06070C;
+@define-color outer-background #050509;
+@define-color text-color #e4e3e3;
+@define-color text-color-contrast #ffffff;
+@define-color text-highlight #ffffff;
+@define-color buttons-bg #9b9b9b;
+@define-color separator #262626;
+@define-color menu-border #51369e;
+@import "qubes-menu-base.css";
